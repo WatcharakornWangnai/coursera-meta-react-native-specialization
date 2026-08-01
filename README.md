@@ -12,7 +12,7 @@ An 8-course program by Meta covering cross-platform mobile app development with 
 
 - [ ] Course 1 — Introduction to Mobile Development · *HTML, CSS, React Native overview, dev environment*
 - [x] Course 2 — Programming with JavaScript · *JS fundamentals, functions, scope, testing*
-- [ ] Course 3 — Version Control · *Git, GitHub, branching, command line* (In progress)
+- [x] Course 3 — Version Control · *Git, GitHub, branching, command line* (In progress)
 - [ ] Course 4 — React Basics · *components, props, JSX, state, hooks*
 - [ ] Course 5 — React Native · *core components, styling, navigation, lists*
 - [ ] Course 6 — Working with Data · *REST APIs, fetch, async, data persistence*
